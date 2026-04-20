@@ -1,5 +1,5 @@
 {
-  "name": "@shrayasr/pi-toasty",
+  "name": "pi-toasty",
   "version": "0.1.0",
   "description": "Pi package that shows desktop toast notifications when pi is ready for input.",
   "type": "module",
