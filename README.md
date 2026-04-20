@@ -1,4 +1,4 @@
-# @shrayasr/pi-toasty
+# pi-toasty
 
 Desktop toast notifications for [pi](https://www.npmjs.com/package/@mariozechner/pi-coding-agent) when the agent finishes and is ready for input.
 
@@ -30,25 +30,25 @@ If `toasty` is missing or cannot be started, the extension fails silently and pi
 Global install:
 
 ```bash
-pi install npm:@shrayasr/pi-toasty
+pi install npm:pi-toasty
 ```
 
 Project-local install:
 
 ```bash
-pi install -l npm:@shrayasr/pi-toasty
+pi install -l npm:pi-toasty
 ```
 
 Try without installing permanently:
 
 ```bash
-pi -e npm:@shrayasr/pi-toasty
+pi -e npm:pi-toasty
 ```
 
 ## Remove
 
 ```bash
-pi remove npm:@shrayasr/pi-toasty
+pi remove npm:pi-toasty
 ```
 
 ## Development
