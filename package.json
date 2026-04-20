@@ -1,6 +1,6 @@
 {
   "name": "pi-toasty",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi package that shows desktop toast notifications when pi is ready for input.",
   "type": "module",
   "license": "MIT",
